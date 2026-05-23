@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalPulse News Aggregator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <h1>GlobalPulse <span>News</span></h1>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search global articles...">
+            <button id="search-btn">Search</button>
+        </div>
+    </header>
+
+    <nav class="category-nav">
+        <button class="nav-btn active" data-category="general">General</button>
+        <button class="nav-btn" data-category="world">World</button>
+        <button class="nav-btn" data-category="nation">Nation</button>
+        <button class="nav-btn" data-category="business">Business</button>
+        <button class="nav-btn" data-category="technology">Technology</button>
+        <button class="nav-btn" data-category="sports">Sports</button>
+        <button class="nav-btn" data-category="science">Science</button>
+    </nav>
+
+    <main class="container">
+        <div id="news-grid" class="news-grid">
+            <div class="loading">Loading top global stories...</div>
+        </div>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
